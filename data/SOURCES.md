@@ -1,0 +1,9 @@
+# Source and definitions
+
+- Ryanair Group, [2026 Annual Report](https://investor.ryanair.com/wp-content/uploads/2026/06/Ryanair-2026-Annual-Report.pdf), p. 169 (selected financial data, FY22-FY26), p. 4 (financial summary: cash and fuel).
+- Ryanair Group, [FY26 Results](https://investor.ryanair.com/wp-content/uploads/2026/05/FY26-Ryanair-Results.pdf), cash flow statement and segment information (cash purchase of PPE, depreciation).
+- Ryanair Group, [2026 Form 20-F](https://investor.ryanair.com/wp-content/uploads/2026/06/20F-Statement-2026.pdf), lease liabilities.
+- easyJet plc, [2026 Annual Report and Accounts](https://s203.q4cdn.com/522538739/files/content_files/51803_easyjet_AR26_Interactive-Web.pdf), pp. 22-23 (reported operating profit, depreciation, adjusted net cash components), p. 93 (cash flow statement), p. 139 (five-year summary, which is marked unaudited; historical figures as reported). Assets are non-current plus current assets; minority rounding may occur.
+- easyJet plc, [FY26 final results](https://s203.q4cdn.com/522538739/files/content_files/FY26-RNS-FINAL.pdf), p. 4 (fuel costs).
+
+Amounts are in millions of local reporting currency, FY ends March for Ryanair and September for easyJet. No currency conversion. Actual accounting observations are manually transcribed; ratios calculated by Python. The two-year supplemental gross-cash definition includes investment balances and differs by firm; Ryanair gross cash is rounded to whole EUR m. Debt already includes leases. Operating cash flow uses each issuer's reported measure; dividend/interest/derivative classifications and exchange effects differ. Cash PPE is the cash purchase of property, plant and equipment (not an alternative performance measure based on total additions). CFO minus cash PPE is a partial cash-flow proxy, not standardized free cash flow. Data are reported historical results, not estimates or forecasts.
