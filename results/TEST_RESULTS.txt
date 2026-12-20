@@ -1,0 +1,18 @@
+test_cash_proxy (test_analyzer.Tests.test_cash_proxy) ... ok
+test_duplicate (test_analyzer.Tests.test_duplicate) ... ok
+test_invalid_leases (test_analyzer.Tests.test_invalid_leases) ... ok
+test_lease_inclusive (test_analyzer.Tests.test_lease_inclusive) ... ok
+test_missing_detail (test_analyzer.Tests.test_missing_detail) ... ok
+test_missing_first_year (test_analyzer.Tests.test_missing_first_year) ... ok
+test_net_cash (test_analyzer.Tests.test_net_cash) ... ok
+test_observations (test_analyzer.Tests.test_observations) ... ok
+test_operating_margin (test_analyzer.Tests.test_operating_margin) ... ok
+test_revenue_growth (test_analyzer.Tests.test_revenue_growth) ... ok
+test_roe_average (test_analyzer.Tests.test_roe_average) ... ok
+test_unmatched (test_analyzer.Tests.test_unmatched) ... ok
+test_zero_denominator (test_analyzer.Tests.test_zero_denominator) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.140s
+
+OK
